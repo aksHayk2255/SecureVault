@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment variables & secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Firebase service account credentials & key material
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.enc
+backend/secrets/
+backend/vault_storage/
+backend/vault_data/
+
+# Logs & OS files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
